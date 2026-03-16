@@ -4,3 +4,4 @@ django-environ==0.13.0
 flake8==7.3.0
 requests
 psycopg2==2.9.10
+drf-spectacular
